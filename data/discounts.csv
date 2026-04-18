@@ -1,0 +1,16 @@
+product_id,date,discount_pct,discount_reason
+SKU001,2025-01-01,0,Regular Price
+SKU001,2025-01-08,8,Weekend Sale
+SKU001,2025-01-15,0,Regular Price
+SKU002,2025-01-01,0,Regular Price
+SKU002,2025-01-08,16,Clearance
+SKU002,2025-01-15,5,Member Discount
+SKU003,2025-01-01,0,Regular Price
+SKU003,2025-01-08,14,Flash Sale
+SKU003,2025-01-15,0,Regular Price
+SKU004,2025-01-01,0,Regular Price
+SKU004,2025-01-08,14,Promotional
+SKU004,2025-01-15,6,Loyalty Offer
+SKU005,2025-01-01,0,Regular Price
+SKU005,2025-01-08,13,Weekend Sale
+SKU005,2025-01-15,0,Regular Price

@@ -1,0 +1,6 @@
+product_id,cost_price,base_price,stock_units,reorder_level,days_of_supply
+SKU001,1400,2699,85,20,18
+SKU002,900,1899,210,50,14
+SKU003,120,379,520,100,22
+SKU004,1800,3499,42,10,30
+SKU005,350,899,180,40,12

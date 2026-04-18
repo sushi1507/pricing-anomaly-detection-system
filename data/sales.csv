@@ -1,0 +1,16 @@
+product_id,product_name,category,date,sales_price,units_sold
+SKU001,AlphaX Headphones,Electronics,2025-01-01,2499,12
+SKU001,AlphaX Headphones,Electronics,2025-01-08,2299,18
+SKU001,AlphaX Headphones,Electronics,2025-01-15,2699,8
+SKU002,ZenBrand Sneakers,Apparel,2025-01-01,1899,25
+SKU002,ZenBrand Sneakers,Apparel,2025-01-08,1599,40
+SKU002,ZenBrand Sneakers,Apparel,2025-01-15,1799,30
+SKU003,CoreLine Face Wash,FMCG,2025-01-01,349,60
+SKU003,CoreLine Face Wash,FMCG,2025-01-08,299,90
+SKU003,CoreLine Face Wash,FMCG,2025-01-15,379,45
+SKU004,NovaPro Blender,Home & Kitchen,2025-01-01,3499,7
+SKU004,NovaPro Blender,Home & Kitchen,2025-01-08,2999,15
+SKU004,NovaPro Blender,Home & Kitchen,2025-01-15,3299,9
+SKU005,EliteWare Yoga Mat,Sports,2025-01-01,799,35
+SKU005,EliteWare Yoga Mat,Sports,2025-01-08,699,55
+SKU005,EliteWare Yoga Mat,Sports,2025-01-15,899,20
